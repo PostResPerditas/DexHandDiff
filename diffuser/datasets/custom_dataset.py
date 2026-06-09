@@ -4,6 +4,11 @@ import gymnasium as gym
 import h5py
 from tqdm import tqdm
 
+try:
+    import gymnasium_robotics
+    gym.register_envs(gymnasium_robotics)
+except Exception as e:
+    print(f"[Warning] Failed to register gymnasium_robotics envs: {e}")
 
 def get_keys(h5file):
     keys = []

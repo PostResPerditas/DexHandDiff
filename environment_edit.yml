@@ -1,0 +1,12 @@
+name: diffuser
+channels:
+- defaults
+- conda-forge
+dependencies:
+- python=3.8
+- pip=24.0
+- patchelf=0.17.2
+- setuptools=63.2.0
+- wheel=0.38.4
+- cython=0.29.36
+- pip

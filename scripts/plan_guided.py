@@ -30,8 +30,10 @@ def quaternion_to_euler(q):
 # -----------------------------------------------------------------------------#
 
 class Parser(utils.Parser):
-    dataset: str = 'pen-expert-v1'
-    config: str = 'config.adroit_pen'
+    # dataset: str = 'pen-expert-v1'
+    # config: str = 'config.adroit_pen'
+    dataset: str = 'door-expert-v1'
+    config: str = 'config.adroit_door'
     # dataset: str = 'block-expert-v1'
     # config: str = 'config.shadow_block'  # 'config.adroit_pen'
 

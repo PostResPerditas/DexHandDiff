@@ -17,7 +17,11 @@ from .arrays import to_np
 from .video import save_video, save_videos
 
 from diffuser.datasets.d4rl import load_environment
-
+try:
+    import gymnasium_robotics
+    gym.register_envs(gymnasium_robotics)
+except Exception as e:
+    print(f"[Warning] Failed to register gymnasium_robotics envs: {e}")
 
 # -----------------------------------------------------------------------------#
 # ------------------------------- helper structs ------------------------------#
